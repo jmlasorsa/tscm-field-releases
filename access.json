@@ -1,8 +1,8 @@
 {
-  "note": "Hash of the TSCM Field app access code. The code itself is never stored here.",
-  "salt": "fcee1f3e9e3e651de149e210db31af03",
+  "note": "Retired on 2026-11-30: the app now uses license keys. This is a random code nobody knows, so the old shared code no longer opens old app versions.",
+  "salt": "4104dff2c762a0ec47e50d265d1fa41d",
   "iterations": 300000,
   "hashes": [
-    "f44f79ba1789f9f51a81411ea1bfd6b54a4f1fb4e8a8f802c23197c1e8de46c0"
+    "0bf020a1e6a66d9c9b07ae9f9a32a62aa088ef16544b97b5092a1f5f747080bc"
   ]
 }
